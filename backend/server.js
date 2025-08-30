@@ -13,8 +13,11 @@ const authRouter = require('./routes/auth');
 const consultationRouter = require('./routes/consultation');
 const imageToTextRouter = require('./routes/imageToText');
 const { connectDB } = require('./config/database');
+
+
 const express = require("express");
 
+//Running Port = 3000
 const port = process.env.PORT || 3000;
 
 const server = http.createServer(app);
